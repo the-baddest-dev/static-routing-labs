@@ -26,7 +26,7 @@ The exercise did not ask for a return path from the SQI Network to the Shukrah N
 ## FILES
 - `lab-03.pkt`: Packet Tracer file
 - `topology.png`: topology screenshot
-- `recording.webm`: screen recording
+- `recording.webm`: screen recording of the configuration and ping tests (click the file, then download it to watch)
 
 ## TOOLS
 Cisco Packet Tracer
