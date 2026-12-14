@@ -32,7 +32,7 @@ Ping tests were successful between:
 ## FILES
 - `static.pkt`: Packet Tracer file
 - `topology.png`: topology screenshot
-- `recording.webm`: screen recording of the configuration and ping tests
+- `recording.webm`: screen recording of the configuration and ping tests (click the file, then download it to watch)
 
 ## TOOLS
 Cisco Packet Tracer
